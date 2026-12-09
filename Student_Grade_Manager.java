@@ -44,7 +44,7 @@ public class Student_Grade_Manager {
           input.nextLine();
             System.out.println(" Enter Student name: ");
             
-            String name=input.next();
+            String name=input.nextLine();
             
             
             
@@ -77,7 +77,8 @@ public class Student_Grade_Manager {
       int choice=0;
       do{
         showMenu();
-        switch(choice){
+          choice=input.nextInt();
+          switch(choice){
             case 1:
                 displayAll(students);
                 break;
@@ -135,7 +136,7 @@ public class Student_Grade_Manager {
 int searchid=input.nextInt();
 
 for(int i=0;i<students.length;i++){
-    if(students[i].getId()==searchid)
+    if(students[i].getId()==searchid){
         students[i].displayInfo();
     return;
 }
@@ -202,7 +203,7 @@ if(!foundpass){
       int countfail=0;
       
       for(int i=0;i<students.length;i++){
-          if(students[i].getStatus().equals("pass")){
+          if(students[i].getStatus().equals("Pass")){
               countpass++;
           }else{
               countfail++;
